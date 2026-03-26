@@ -1,0 +1,5 @@
+Menu manager si occupa di far pulsare il sottotitolo e di contenere la funzione collegata al bottone di "Start";
+
+Il game manager si occupa delle wave di nemici, di GameOver e di GameRestart (uguale a StartGame() del menù manager, ma è una funzione diversam, effettivamente avrei potuto unirle)
+
+sparo = CharacterController prende l'input > Bullet Manager istanzia il colpo sotto l'oggetto Shooting_Manager > BulletShot "spara" e si stacca dall'oggetto Shooting_Manager > bullet orbit distrugge il colpo in orbita insieme al rig.
